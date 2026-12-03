@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.14.3
+
+### December 2026 Trading Post
+
+- **Whaletested Crest-Horn** - 500 Trader's Tender
+- **Kalu'ak Crest-Horn** - 500 Trader's Tender, back from December 2025
+
+This month's Traveler's Log reward is a transmog ensemble, not a mount. The Floestrider and Cragstepper Crest-Horns are still waiting their turn, and stay out of the list until they actually appear in the shop.
+
 ## 3.14.2
 
 **Forever: the Striped Dawnsaber, White Kodo and Black Skeletal Horse now sit

@@ -1449,6 +1449,11 @@ MCLcore.mountList[21] = {
 			mounts = {250928, 282648, 282649, 250926},
 			mountID = {}
 		},
+		Dec2026 = {
+			name = "December 2026",
+			mounts = {250105, 248994},
+			mountID = {}
+		},
 		BonusRewards = {
 			name = "Bonus Rewards",
 			mounts = {211085, 263451},
@@ -1456,7 +1461,7 @@ MCLcore.mountList[21] = {
 		},
 		TradingPostTBA = {
 			name = "Future Trading Post",
-			mounts = {"m1595", 226044, 235554, 235557, 235659, 238902, 238901, 238968, 238900, 243593, 243597, 243590, 243592, 247791, 246919, 247794, 247722, 247720, 246917, 246920, 250108, 250106, 250927, 250105, 260896, 262707, 260894, 262706, 263449, 263450, 260895, 262708},
+			mounts = {"m1595", 226044, 235554, 235557, 235659, 238902, 238901, 238968, 238900, 243593, 243597, 243590, 243592, 247791, 246919, 247794, 247722, 247720, 246917, 246920, 250108, 250106, 250927, 260896, 262707, 260894, 262706, 263449, 263450, 260895, 262708},
 			mountID = {}
 		},
 	}
@@ -2444,8 +2449,8 @@ MCLcore.mountNotes = {
 	[247794] = "Datamined for the Trading Post (Patch 11.2.0). Not yet offered in any monthly rotation.",
 	[247795] = "Trading Post (September 2025 and September 2026) for 325 Trader's Tender.",
 	[248761] = "Drops from Keg-Shaped Treasure Chest (Coren Direbrew kill) during Brewfest. Very low drop rate (~0.4%). Once per day per character. Run on all eligible alts daily.",
-	[248994] = "Trading Post (December 2025) for 500 Trader's Tender.",
-	[250105] = "Datamined for the Trading Post (Patch 11.2.5). Not yet offered in any monthly rotation.",
+	[248994] = "Trading Post (December 2025 and December 2026) for 500 Trader's Tender.",
+	[250105] = "Trading Post (December 2026) for 500 Trader's Tender.",
 	[250106] = "Datamined for the Trading Post (Patch 11.2.5). Not yet offered in any monthly rotation.",
 	[250108] = "Datamined for the Trading Post (Patch 11.2.5). Not yet offered in any monthly rotation.",
 	[250191] = "Legion Remix reward. Also offered on the Trading Post (October 2026) for 700 Trader's Tender.",
