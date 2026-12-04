@@ -588,6 +588,13 @@ function Guide:IsUnavailableOnChar(mountID)
     local _, _, _, _, _, _, _, isFactionSpecific, faction, shouldHideOnChar =
         C_MountJournal.GetMountInfoByID(mountID)
 
+    -- Faction-locked to obtain, though the journal says either faction can
+    -- use it (see MCLcore.factionLockedMounts in core/data.lua).
+    local locked = MCLcore.factionLockedMounts and MCLcore.factionLockedMounts[mountID]
+    if locked ~= nil then
+        isFactionSpecific, faction = true, locked
+    end
+
     -- Blizzard's own "hide on this character" flag covers wrong class AND wrong
     -- faction (and other per-character restrictions).
     --

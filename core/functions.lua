@@ -73,9 +73,13 @@ local function IsMountFactionSpecific(id)
     -- If an error occurred, print the error message along with the id that caused the error
     if not ok then
         return nil, nil
-    else
-        return faction, isFactionSpecific
     end
+    -- Faction-locked to obtain, though the journal says either faction can use it
+    local locked = MCLcore.factionLockedMounts and MCLcore.factionLockedMounts[tonumber(mount_Id)]
+    if locked ~= nil then
+        return locked, true
+    end
+    return faction, isFactionSpecific
 end
 
 MCLcore.Function.IsMountFactionSpecific = IsMountFactionSpecific

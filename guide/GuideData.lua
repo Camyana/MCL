@@ -2156,7 +2156,13 @@ MCL_GUIDE_DATA.mounts = {
 		itemId = 169163,
 		chance = 200,
 		coords = {
-			{ m = 1355, x = 53.6, y = 41.4 },
+			{ m = 1355, x = 53.8, y = 42.2, n = "Soundless" },
+			{ m = 1355, x = 54.7, y = 50.4, n = "Soundless" },
+			{ m = 1355, x = 57.6, y = 51.7, n = "Soundless" },
+			{ m = 1355, x = 58.1, y = 42.0, n = "Soundless" },
+			{ m = 1355, x = 60.1, y = 47.8, n = "Soundless" },
+			{ m = 1355, x = 62.4, y = 59.5, n = "Soundless" },
+			{ m = 1355, x = 64.7, y = 51.6, n = "Soundless" },
 		},
 	},
 	[300150] = {

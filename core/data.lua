@@ -1778,6 +1778,16 @@ MCLcore.regionalFilter = {
 	['KR'] = {210077},
 }
 
+-- Mounts the journal treats as usable by either faction, though only one
+-- faction can ever earn them - usually because the reputation that sells
+-- them is faction-locked.  The journal's own faction flag says nothing
+-- here, so the faction filters read this table first.  Keyed by journal
+-- mount ID, using the journal's convention: 0 = Horde, 1 = Alliance.
+MCLcore.factionLockedMounts = {
+	[1230] = 0, -- Unshackled Waveray: The Unshackled (Horde)
+	[1231] = 1, -- Ankoan Waveray: Waveblade Ankoan (Alliance)
+}
+
 MCLcore.mountNotes = {
 	[13335] = "Drops from Lord Aurius Rivendare (final boss) in Stratholme (undead side). Very low drop rate (~0.8%). Fast farm: kill boss, reset, repeat. Subject to 10 instances/hour lockout. {{m:23,26.8,11.6}}",
 	[19872] = "No longer drops in-game. Only available from the Black Market Auction House via Unclaimed Black Market Container. Originally dropped by Bloodlord Mandokir in Zul'Gurub (removed in Cataclysm).",
@@ -2093,8 +2103,8 @@ MCLcore.mountNotes = {
 	[166539] = "Reward from the Glory of the Dazar'alor Raider achievement. Requires completing all boss-specific achievements in Battle of Dazar'alor.",
 	[166705] = "Drops from {{npc:158041,N'Zoth the Corruptor}} in Ny'alotha, the Waking City on Mythic difficulty. Very low drop rate (~1%). Was 100% during current content. Also available on the Black Market Auction House. {{m:1530,15.0,55.0}}",
 	[166745] = "Purchased from {{npc:142692,Captain Klarisa}} (Alliance) or {{npc:142693,Captain Zen'taga}} (Horde) for 1,000 Seafarer's Dubloons. Dubloons are earned from Island Expeditions.",
-	[167167] = "Purchased from {{npc:154140,Artisan Okata}} in Nazjatar for 150 Prismatic Manapearls. Requires Revered with Waveblade Ankoan. Alliance only.",
-	[167170] = "Purchased from {{npc:154169,Finder Palta}} in Nazjatar for 150 Prismatic Manapearls. Requires Revered with The Unshackled. Horde only.",
+	[167167] = "Purchased from {{npc:154140,Artisan Okata}} in Nazjatar for 250 Prismatic Manapearls. Requires Exalted with Waveblade Ankoan, an Alliance-only reputation, so only Alliance characters can buy it.",
+	[167170] = "Purchased from Finder Pruc in Nazjatar for 250 Prismatic Manapearls. Requires Exalted with The Unshackled, a Horde-only reputation, so only Horde characters can buy it.",
 	[167171] = "Reward from the Glory of the Eternal Raider achievement. Requires completing all boss-specific achievements in The Eternal Palace raid.",
 	[167751] = "Crafted through the Paint Vial system in Mechagon. Collect 8 different color Paint Vials from Mechagon rares and treasures, then apply them to the Junkyard Tinkering crafting station with a Blueprint: Mechanocat. Paint Vials drop from specific Mechagon rares at ~5-10% rates.",
 	[167894] = "Sold by Kronnus in Warspear (Horde) or Tempra in Stormshield (Alliance) for 5,000 Timewarped Badges during Warlords of Draenor Timewalking. Ground mount.",
@@ -2110,7 +2120,7 @@ MCLcore.mountNotes = {
 	[168829] = "Purchased from {{npc:150716,Stolen Royal Vendorbot}} in Mechagon for 524,288g. Requires Exalted with Rustbolt Resistance. Price fluctuates based on Pascal running.",
 	[168830] = "Drops from {{npc:144838,King Mechagon}} in Operation: Mechagon dungeon on Hard Mode. Approximately 1-2% drop rate. Hard Mode requires not pressing any red buttons throughout the dungeon. {{m:1462,72.0,36.9}}",
 	[169162] = "Reward from the Battle for Azeroth Pathfinder, Part Two achievement. Requires completing Part One (exploration, rep, story) plus the Mechagon and Nazjatar exploration achievements.",
-	[169163] = "Drops from {{npc:152681,Prince Typhonus}} or {{npc:152682,Prince Vortran}} in Nazjatar at approximately 1-3% drop rate. These are summoned rares in the murloc area.",
+	[169163] = "Drops from {{npc:152290,Soundless}}, a rare in the Coral Forest of Nazjatar, at roughly a 0.5% drop rate. Soundless floats on top of the tall coral pillars and has seven spawn points, all pinned on the map. It respawns on a long, irregular timer, so check every spot. Flying makes the pillars much easier to reach.",
 	[169194] = "Reward from the Undersea Usurper achievement. Requires completing a large number of Nazjatar achievements including exploration, combat, and quest-related tasks.",
 	[169198] = "Drops from the Waveblade Ankoan (Alliance) or Unshackled (Horde) Paragon reputation cache at approximately 3-5% drop rate. Continue earning rep past Exalted for paragon caches by doing Nazjatar world quests and dailies.",
 	[169199] = "Reward from completing the quest Friends in Need in Nazjatar. Requires completing the full Nazjatar introductory campaign and befriending all three Nazjatar bodyguards.",

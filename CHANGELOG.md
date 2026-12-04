@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.14.5
+
+### Fixes
+
+- **Unshackled Waveray no longer shows for Alliance, and Ankoan Waveray no longer shows for Horde.** The game lets either faction ride both, so MCL took them for neutral mounts. But each is sold only for a faction-locked reputation, so only one side can ever earn it. Both are now filtered by faction everywhere MCL lists or counts mounts, as well as in the zone guide and alerts. Their notes now give the right vendor, Exalted rather than Revered, and 250 Prismatic Manapearls.
+- **Silent Glider drops from Soundless, not Prince Typhonus or Prince Vortran.** The note now says so. The map pins now cover all seven of Soundless's spawn points on the coral pillars of Nazjatar's Coral Forest, instead of one unnamed spot.
+
+Thanks to KomsBoult for reporting both.
+
 ## 3.14.4
 
 ### Talebound

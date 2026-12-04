@@ -378,8 +378,8 @@ MCL_GUIDE_VENDOR_DATA = {
     [1214] = { { npc = "Provisioner Stoutforge", zone = "Tiragarde Sound", m = 895, x = 66.8, y = 25.4 } },  -- Azureshell Krolusk
     [1215] = { { npc = "Provisioner Mukra", zone = "Zuldazar", m = 1165, x = 51.2, y = 95.2 } },  -- Rubyshell Krolusk
     [1216] = { { npc = "Provisioner Stoutforge", zone = "Tiragarde Sound", m = 895, x = 66.8, y = 25.4 } },  -- Priestess' Moonsaber
-    [1230] = { { npc = "Finder Pruc", zone = "Nazjatar", m = 1355, x = 49, y = 62.2 } },  -- Unshackled Waveray
-    [1231] = { { npc = "Artisan Okata", zone = "Nazjatar", m = 1355, x = 37.8, y = 55.6 } },  -- Ankoan Waveray
+    [1230] = { { npc = "Finder Pruc", zone = "Nazjatar", faction = "Horde", m = 1355, x = 49, y = 62.2 } },  -- Unshackled Waveray
+    [1231] = { { npc = "Artisan Okata", zone = "Nazjatar", faction = "Alliance", m = 1355, x = 37.8, y = 55.6 } },  -- Ankoan Waveray
     [1239] = { { npc = "Pascal-K1N6", zone = "Mechagon", m = 1462, x = 71.4, y = 32.4 } },  -- X-995 Mechanocat
     [1242] = { { npc = "Kronnus", zone = "Warspear", m = 624, x = 42.4, y = 54.6 } },  -- Beastlord's Irontusk
     [1243] = { { npc = "Kronnus", zone = "Warspear", m = 624, x = 42.4, y = 54.6 } },  -- Beastlord's Warwolf
