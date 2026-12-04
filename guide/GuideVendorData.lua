@@ -562,4 +562,15 @@ MCL_GUIDE_VENDOR_DATA = {
     [2915] = { { npc = "Sergeant Vornin", zone = "Silvermoon City", m = 2393, x = 48.6, y = 50.6 } },  -- Unbound Manawyrm
     [2933] = { { npc = "Gamesmaster Fleurian", zone = "Silvermoon City", m = 2393 } },  -- Breaker Bee (Decor Duels)
     [2935] = { { npc = "Sergeant Vornin", zone = "Silvermoon City", m = 2393, x = 48.6, y = 50.6 } },  -- Void-Corrupted Hawkstrider
+    [2927] = { { npc = "Nib", zone = "Quillgrave" } },  -- Ambermill Traveler's Rouncey
+    [3135] = { { npc = "Nib", zone = "Quillgrave" } },  -- Autumn Dream Jumper
+    [2521] = { { npc = "Nib", zone = "Quillgrave" } },  -- Enchanted Woodland Wanderer
+    [3136] = { { npc = "Nib", zone = "Quillgrave" } },  -- Shadowpaw Wood Watcher
+    [3134] = { { npc = "Nib", zone = "Quillgrave" } },  -- Stone-Carved Crusher
+    [2581] = { { npc = "Nib", zone = "Quillgrave" } },  -- Faith-Cursed Courser
+    [2481] = { { npc = "Nib", zone = "Quillgrave" } },  -- Lost Mare of the Maddening Faire
+    [2494] = { { npc = "Nib", zone = "Quillgrave" } },  -- Night Court Courier
+    [2187] = { { npc = "Nib", zone = "Quillgrave" } },  -- The Watcher in the Waves
+    [3000] = { { npc = "Nib", zone = "Quillgrave" } },  -- Shadowbound Storybook
+    [2806] = { { npc = "Any Timewalking Vendor", zone = "" } },  -- Spawn of Vyranoth
 }

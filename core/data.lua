@@ -791,7 +791,7 @@ MCLcore.mountList[14] = {
 		},
 		TimeWalking = {
 			name = "Timewalking",
-			mounts = {129923, 129922, 87775, 167894, 167895, 133543, 188674, 187595, 231374, 224398, 224399, 234730, 232624, 205208, 234721, 234716, 234740, 238739, 245694, 245695, 257513, 257514, 257516, 257511, 258515, 259463, 258884, 192778, 210140},
+			mounts = {129923, 129922, 87775, 167894, 167895, 133543, 188674, 187595, 231374, 224398, 224399, 234730, 232624, 205208, 234721, 234716, 234740, 238739, 245694, 245695, 257513, 257514, 257516, 257511, 258515, 259463, 258884, 192778, 210140, 182083, 258488, 287513},
 			mountID = {}
 		},
 		WinterVeil = {
@@ -1204,6 +1204,11 @@ MCLcore.mountList[20] = {
 			mounts = {274650, 274649, 275664},
 			mountID = {}
 		},
+		Talebound = {
+			name = "Talebound",
+			mounts = {268362, 282272, 238900, 282278, 282271, 243597, 235554, 235659, 223284, 275255},
+			mountID = {}
+		},
 		Treasure = {
 			name = "Treasures",
 			mounts = {252017, 257223, 257444, 257446, 256423, "m2912"},
@@ -1461,7 +1466,7 @@ MCLcore.mountList[21] = {
 		},
 		TradingPostTBA = {
 			name = "Future Trading Post",
-			mounts = {"m1595", 226044, 235554, 235557, 235659, 238902, 238901, 238968, 238900, 243593, 243597, 243590, 243592, 247791, 246919, 247794, 247722, 247720, 246917, 246920, 250108, 250106, 250927, 260896, 262707, 260894, 262706, 263449, 263450, 260895, 262708},
+			mounts = {"m1595", 226044, 235557, 238902, 238901, 238968, 243593, 243590, 243592, 247791, 246919, 247794, 247722, 247720, 246917, 246920, 250108, 250106, 250927, 260896, 262707, 260894, 262706, 263449, 263450, 260895, 262708},
 			mountID = {}
 		},
 	}
@@ -1572,6 +1577,21 @@ MCLcore.mountList[25] = {
 		BlizzardStore = {
 			name = "Blizzard Store",
 			mounts = {275756},
+			mountID = {}
+		},
+	}
+}
+MCLcore.mountList[26] = {
+	name = "Patch 12.1.7",
+	categories = {
+		Talebound = {
+			name = "Talebound",
+			mounts = {268362, 282272, 238900, 282278, 282271, 243597, 235554, 235659, 223284, 275255},
+			mountID = {}
+		},
+		Timewalking = {
+			name = "Timewalking",
+			mounts = {287513},
 			mountID = {}
 		},
 	}
@@ -1733,6 +1753,7 @@ local whatsNew = {
 	{ toc = 120007, name = "12.0.7 - What's New?", list = 23 },
 	{ toc = 120100, name = "12.1 - What's New?", list = 24 },
 	{ toc = 120105, name = "12.1.5 - What's New?", list = 25 },
+	{ toc = 120107, name = "12.1.7 - What's New?", list = 26 },
 }
 
 local current
@@ -2396,7 +2417,7 @@ MCLcore.mountNotes = {
 	[234730] = "Sold by Kiatke for 5,000 Timewarped Badges during Cataclysm Timewalking. Flying mount.",
 	[234740] = "Sold by Mistweaver Xia on the Timeless Isle for 5,000 Timewarped Badges during Mists of Pandaria Timewalking.",
 	[235515] = "Reward from the A Farewell to Arms achievement. This is the BFA expansion meta-achievement requiring completion of a large number of BFA content achievements.",
-	[235554] = "Datamined for the Trading Post (Patch 11.1.0). Not yet offered in any monthly rotation.",
+	[235554] = "Purchased from Nib in Quillgrave for 3,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7. Datamined for the Trading Post earlier but never offered there.",
 	[235555] = "Trading Post (April 2025) for 575 Trader's Tender.",
 	[235556] = "Trading Post (April 2025) for 575 Trader's Tender.",
 	[235557] = "Datamined for the Trading Post (Patch 11.1.0). Not yet offered in any monthly rotation.",
@@ -2405,7 +2426,7 @@ MCLcore.mountNotes = {
 	[235650] = "Trading Post (March 2025) for 700 Trader's Tender.",
 	[235657] = "Trading Post (March 2025) for 700 Trader's Tender.",
 	[235658] = "Drops from Heart-Shaped Box (Apothecary Hummel kill) during Love is in the Air. Extremely rare drop. Once per day per character. Run on all eligible alts daily.",
-	[235659] = "Datamined for the Trading Post (Patch 11.1.0). Not yet offered in any monthly rotation.",
+	[235659] = "Purchased from Nib in Quillgrave for 3,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7. Datamined for the Trading Post earlier but never offered there.",
 	[235662] = "Trading Post (April 2025) for 325 Trader's Tender.",
 	[235700] = "In the Trade District, find the first note near the well (right of the mini-boss) to learn if the recipe is Cooked or Uncooked. \nAfter the boss, check the second note at the top of the stairs for the required food. \nIf Raw: use the ingredient as-is (Fresh Fillet, Chopped Mycobloom, Spiced Meat Stock, or Portioned Steak).\nIf Cooked: use the cooked version (Fresh Fillet → Skewered Fillet, Portioned Steak → Unseasoned Field Steak). \nAdd the correct food to the bowl right of the stairs, then click \"Rattle the Bowl.\"\nKill the gryphon that spawns and loot the mount.",
 	[235705] = "Collect 4 horseshoes in the Stormwind Horrific Vision (requires 1+ mask equipped) and use the forge to summon a rare that drops the mount. Queue in Dornogal — must be a Stormwind week.\n\nHorseshoes: \n56, 56 (Cathedral planter)\n52, 82.5 (Mage Quarter) \n61.5, 75.5 (Trade District bank)\n75.5, 58 (Old Town)\nForge: 63, 37 (Dwarven District)\nKill the spawned rare to loot the mount.",
@@ -2415,7 +2436,7 @@ MCLcore.mountNotes = {
 	[236960] = "Drops from Chrome King Gallywix in Liberation of Undermine on Mythic difficulty only. Was 100% during TWW Season 2, now approximately 1%. Also available on the Black Market Auction House.",
 	[238739] = "Sold by any Timewalking vendor for 5,000 Timewarped Badges. Available during any Timewalking event. Flying mount.",
 	[238897] = "Trading Post (May 2025) for 550 Trader's Tender.",
-	[238900] = "Datamined for the Trading Post (Patch 11.1.5). Not yet offered in any monthly rotation.",
+	[238900] = "Purchased from Nib in Quillgrave for 2,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7. Datamined for the Trading Post earlier but never offered there.",
 	[238901] = "Datamined for the Trading Post (Patch 11.1.5). Not yet offered in any monthly rotation.",
 	[238902] = "Datamined for the Trading Post (Patch 11.1.5). Not yet offered in any monthly rotation.",
 	[238941] = "Trading Post (June 2025 and June 2026) for 700 Trader's Tender.",
@@ -2429,7 +2450,7 @@ MCLcore.mountNotes = {
 	[243593] = "Datamined for the Trading Post (Patch 11.1.7). Not yet offered in any monthly rotation.",
 	[243594] = "Trading Post Traveler's Log reward (July 2025). Earned by completing the monthly activities bar.",
 	[243596] = "Trading Post (July 2025 and July 2026) for 575 Trader's Tender.",
-	[243597] = "Datamined for the Trading Post (Patch 11.1.7). Not yet offered in any monthly rotation.",
+	[243597] = "Purchased from Nib in Quillgrave for 3,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7. Datamined for the Trading Post earlier but never offered there.",
 	[245694] = "Sold by Churbro in Boralus / Dazar'alor for 5,000 Timewarped Badges during Battle for Azeroth Timewalking. Ground mount.",
 	[245695] = "Sold by Churbro in Boralus / Dazar'alor for 5,000 Timewarped Badges during Battle for Azeroth Timewalking. Ground mount.",
 	[245936] = "Trading Post (July 2025) for 325 Trader's Tender.",
@@ -2480,7 +2501,7 @@ MCLcore.mountNotes = {
 	[257516] = "Reward from the achievement Master of the Turbulent Timeways IV, or selectable from Ta'readon's Mount Voucher. Complete Turbulent Timeways meta achievements.",
 	[258515] = "Sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking. Flying mount.",
 	[259227] = "Requires Rank 6",
-	[258884] = "Reward from the achievement \"Master of the Turbulent Timeways V.\" Earned through Timewalking (Turbulent Timeways).",
+	[258884] = "Sold by any Timewalking vendor for 5,000 Timewarped Badges. Originally the reward from the achievement \"Master of the Turbulent Timeways V.\"",
 	[259238] = "Requires Rank 8",
 	[259463] = "Sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking. Ground mount.",
 	[260231] = "Drops from the final boss of Magisters' Terrace (Midnight). Low drop rate.",
@@ -2560,6 +2581,15 @@ MCLcore.mountNotes = {
 	[282648] = "Trading Post (November 2026) for 500 Trader's Tender.",
 	[282649] = "Trading Post Traveler's Log reward (November 2026). Earned by completing the monthly activities bar.",
 	[283363] = "Reward from the achievement \"Let Me Solo Him: Kindo'jan\": defeat Kindo'jan in the Labyrinth on Tier 11 with no other players in your party, during Midnight Season 2.",
+	[268362] = "Purchased from Nib in Quillgrave for 2,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
+	[282272] = "Purchased from Nib in Quillgrave for 2,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
+	[282278] = "Purchased from Nib in Quillgrave for 2,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
+	[282271] = "Purchased from Nib in Quillgrave for 2,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
+	[223284] = "Purchased from Nib in Quillgrave for 3,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
+	[275255] = "Purchased from Nib in Quillgrave for 4,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
+	[287513] = "Reward from the achievement \"Master of the Turbulent Timeways VI.\" Gain Mastery of Timeways in any 4 weeks of Turbulent Timeways VI, which runs from December 1, 2026 to January 26, 2027.",
+	[182083] = "Sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking.",
+	[258488] = "Sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking.",
 	["m1046"] = "Paladin only. Automatically learned by Dark Iron Dwarf Paladins. Alliance.",
 	["m1047"] = "Paladin only. Automatically learned by Dwarf Paladins. Alliance.",
 	["m1445"] = "You must solo the entire dungeon Plaguefall on Heroic or Mythic difficulty. {{m:1536,22.2,41.4}}\nAfter defeating the last boss, backtrack to the Domina Venomblade boss arena.\nThe Slime Serpent appears in the pool on the side.",

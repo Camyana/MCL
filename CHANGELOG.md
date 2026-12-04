@@ -1,5 +1,27 @@
 # Changelog
 
+## 3.14.4
+
+### Talebound
+
+All ten Talebound mounts are in, under a new **Midnight > Talebound** category. Every one is bought from Nib in Quillgrave, or through the Talebound store in the game menu, for Bound Silver:
+
+- **Shadowbound Storybook** - 4,000 Bound Silver
+- **The Watcher in the Waves**, **Faith-Cursed Courser**, **Lost Mare of the Maddening Faire**, **Night Court Courier** - 3,000 Bound Silver each
+- **Ambermill Traveler's Rouncey**, **Autumn Dream Jumper**, **Enchanted Woodland Wanderer**, **Shadowpaw Wood Watcher**, **Stone-Carved Crusher** - 2,000 Bound Silver each
+
+Faith-Cursed Courser, Lost Mare, Night Court Courier and Enchanted Woodland Wanderer had been waiting in Future Trading Post. They never reached the Trading Post, and are now Talebound mounts instead.
+
+### Timewalking
+
+- **Markeet of the Infinite** - reward for *Master of the Turbulent Timeways VI*. Earn Mastery of the Timeways in any four weeks of the event, which runs until January 26.
+- **Spawn of Vyranoth** - last Turbulent Timeways' reward is now sold by any Timewalking vendor for 5,000 Timewarped Badges.
+- **Bonecleaver's Skullboar** and **Skypaw Glimmerfur** - sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking. Both had been on sale for a while but were missing from the list.
+
+### Patch 12.1.7
+
+MCL now loads as up to date on 12.1.7, and the What's New section shows this patch's mounts.
+
 ## 3.14.3
 
 ### December 2026 Trading Post

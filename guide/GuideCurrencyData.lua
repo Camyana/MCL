@@ -505,4 +505,15 @@ MCL_GUIDE_CURRENCY_DATA = {
     [1297217] = { { type = "currency", id = 3448, amount = 10000 } }, -- Caustic Venomfang
     [1297408] = { { type = "currency", id = 3392, amount = 2250 } }, -- Preyhunter's Fury
     [1298808] = { { type = "currency", id = 3316, amount = 10 } }, -- Corroded Soul Crusher
+    [1282274] = { { type = "currency", id = 3361, amount = 2000 } }, -- Ambermill Traveler's Rouncey
+    [1313284] = { { type = "currency", id = 3361, amount = 2000 } }, -- Autumn Dream Jumper
+    [1226531] = { { type = "currency", id = 3361, amount = 2000 } }, -- Enchanted Woodland Wanderer
+    [1313363] = { { type = "currency", id = 3361, amount = 2000 } }, -- Shadowpaw Wood Watcher
+    [1313280] = { { type = "currency", id = 3361, amount = 2000 } }, -- Stone-Carved Crusher
+    [1235820] = { { type = "currency", id = 3361, amount = 3000 } }, -- Faith-Cursed Courser
+    [1217340] = { { type = "currency", id = 3361, amount = 3000 } }, -- Lost Mare of the Maddening Faire
+    [1218014] = { { type = "currency", id = 3361, amount = 3000 } }, -- Night Court Courier
+    [448849] = { { type = "currency", id = 3361, amount = 3000 } }, -- The Watcher in the Waves
+    [1296315] = { { type = "currency", id = 3361, amount = 4000 } }, -- Shadowbound Storybook
+    [1264184] = { { type = "currency", id = 1166, amount = 5000 } }, -- Spawn of Vyranoth
 }

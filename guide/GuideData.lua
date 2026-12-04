@@ -44,8 +44,13 @@ MCL_GUIDE_DATA.mounts = {
 	},
 	[1264184] = {
 		name = "Spawn of Vyranoth",
-		method = "SPECIAL",
+		method = "VENDOR",
 		itemId = 258884,
+	},
+	[1323203] = {
+		name = "Markeet of the Infinite",
+		method = "SPECIAL",
+		itemId = 287513,
 	},
 	[17481] = {
 		name = "Rivendare's Deathcharger",
