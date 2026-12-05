@@ -2167,10 +2167,13 @@ MCL_GUIDE_DATA.mounts = {
 	},
 	[300150] = {
 		name = "Fabious",
-		method = "NPC",
+		method = "SPECIAL",
 		itemId = 169201,
 		coords = {
-			{ m = 1355, x = 25.6, y = 29.4 },
+			{ m = 1355, x = 27.0, y = 30.8, n = "Fabious (west)" },
+			{ m = 1355, x = 38.4, y = 11.2, n = "Fabious (north)" },
+			{ m = 1355, x = 48.3, y = 85.4, n = "Fabious (south)" },
+			{ m = 1355, x = 75.8, y = 52.4, n = "Fabious (south-east)" },
 		},
 	},
 	[300151] = {

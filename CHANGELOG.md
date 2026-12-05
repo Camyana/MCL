@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.14.6
+
+### Fixes
+
+- **Breezestrider Stallion no longer shows for Alliance, and Pale Thorngrazer no longer shows for Horde.** Each is sold only for an Exalted Ashran reputation that one faction can earn (Vol'jin's Spear or Wrynn's Vanguard), so both are now filtered by faction everywhere MCL lists or counts mounts, and in the zone guide and alerts.
+- **Breezestrider Stallion's vendor is now pinned in Ashran.** The pin had been placed in Nazjatar, on a different NPC named Dazzerian who doesn't sell the mount. It now sits on Dazzerian, the Warspear Quartermaster.
+- **Fabious is now listed as a selfie mount, not a rare drop.** Take a picture of Fabious with a S.E.L.F.I.E. Camera and the mount goes straight into your bags. The map now pins all four places he surfaces in Nazjatar, not one.
+
+Thanks to KomsBoult for reporting these.
+
 ## 3.14.5
 
 ### Fixes

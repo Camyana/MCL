@@ -1786,6 +1786,8 @@ MCLcore.regionalFilter = {
 MCLcore.factionLockedMounts = {
 	[1230] = 0, -- Unshackled Waveray: The Unshackled (Horde)
 	[1231] = 1, -- Ankoan Waveray: Waveblade Ankoan (Alliance)
+	[638] = 0, -- Breezestrider Stallion: Vol'jin's Spear (Horde)
+	[639] = 1, -- Pale Thorngrazer: Wrynn's Vanguard (Alliance)
 }
 
 MCLcore.mountNotes = {
@@ -2125,7 +2127,7 @@ MCLcore.mountNotes = {
 	[169198] = "Drops from the Waveblade Ankoan (Alliance) or Unshackled (Horde) Paragon reputation cache at approximately 3-5% drop rate. Continue earning rep past Exalted for paragon caches by doing Nazjatar world quests and dailies.",
 	[169199] = "Reward from completing the quest Friends in Need in Nazjatar. Requires completing the full Nazjatar introductory campaign and befriending all three Nazjatar bodyguards.",
 	[169200] = "Reward from completing the quest Snapdragon Apprentice in Nazjatar. Requires reaching Rank 3 with a Nazjatar bodyguard (Alliance: Hunter Akana, Farseer Ori, or Bladesman Inowari; Horde: Neri Sharpfin, Vim Brineheart, or Poen Gillbrack).",
-	[169201] = "Drops from various rares in Nazjatar at a very low drop rate. Can drop from {{npc:152712,Blindlight}} {{m:1355,37.0,13.4}} or other Nazjatar rares. Very rare zone-wide drop.",
+	[169201] = "Not a drop. {{npc:65090,Fabious}} surfaces from the water walls around Nazjatar at one of four spots (west, north, south and south-east, all pinned on the map) roughly every 2-8 hours. Take a selfie with him in the shot using the S.E.L.F.I.E. Camera or S.E.L.F.I.E. Camera MkII and the mount goes straight into your bags. A normal screenshot will not work, and it can take a few selfies.",
 	[169202] = "Purchased from {{npc:152084,Mrrl}} in Nazjatar through a secret murloc trading chain. Requires buying and trading specific items between Mrrl's murloc vendors in the correct sequence. Stock rotates daily. Use an addon like MrrlHelper to track the correct trade sequence.",
 	[169203] = "Purchased from {{npc:153512,Finder Palta}} (Horde) or {{npc:151310,Artisan Okata}} (Alliance) in Nazjatar for 150 Prismatic Manapearls. Requires Revered with The Unshackled or Waveblade Ankoan.",
 	[170069] = "Reward from raising the Honeyback Hive reputation to Revered in {{m:942,Stormsong Valley}} (Alliance only). Start at {{m:942,69.0,64.0}} by finding Barry the Bee. Feed jelly to the hive daily. Farming thin and royal jelly from mobs and flowers speeds up the process significantly.",

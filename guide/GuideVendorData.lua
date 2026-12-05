@@ -296,8 +296,8 @@ MCL_GUIDE_VENDOR_DATA = {
     [625] = { { npc = "Gazrix Gearlock / Mimi Wizzlebub", zone = "Stormshield / Warspear", m = 2112, x = 47.2, y = 41.4 } },  -- Domesticated Razorback
     [632] = { { npc = "Dawn-Seeker Krek / Dawn-Seeker Alkset", zone = "Stormshield / Warspear" } },  -- Mosshide Riverwallow
     [635] = { { npc = "Ravenspeaker Skeega / Shadow-Sage Brakoss", zone = "Stormshield / Warspear" } },  -- Shadowmane Charger
-    [638] = { { npc = "Dazzerian", zone = "Warspear", m = 1355, x = 48.8, y = 60.8 } },  -- Breezestrider Stallion
-    [639] = { { npc = "Crafticus Mindbender", zone = "Stormshield", m = 588 } },  -- Pale Thorngrazer
+    [638] = { { npc = "Dazzerian", zone = "Warspear", faction = "Horde", m = 588, x = 48.4, y = 23.8 } },  -- Breezestrider Stallion
+    [639] = { { npc = "Crafticus Mindbender", zone = "Stormshield", faction = "Alliance", m = 588 } },  -- Pale Thorngrazer
     [640] = { { npc = "Necrolord Sipe", zone = "Stormwind City", m = 84, x = 76.8, y = 65.4 } },  -- Vicious War Ram
     [641] = { { npc = "Deathguard Netharian", zone = "Orgrimmar", m = 85, x = 41.8, y = 73 } },  -- Vicious War Raptor
     [645] = { { npc = "Kil'rip", zone = "Horde Garrison Trading Post" } },  -- Ironside Warwolf
