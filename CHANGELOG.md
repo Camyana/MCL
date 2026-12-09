@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.14.8
+
+### Fixes
+
+- **The About panel on WoW Forever now shows the right version.** It had been stuck on 3.14.2 since that release, even though Forever players were getting every update since. Nothing else changes in this release.
+
 ## 3.14.7
 
 ### Fixes
