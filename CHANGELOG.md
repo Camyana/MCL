@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.14.7
+
+### Fixes
+
+- **Bonecleaver's Skullboar and Skypaw Glimmerfur are out of the Timewalking category.** Both were datamined for Collector Ta'steld in 11.2.7, but Blizzard pulled them before they ever went on sale. They are hidden from the mount journal, so no one can collect them right now. They'll come back if Blizzard ever puts them on sale.
+
+Thanks to Ken Bones for the report.
+
 ## 3.14.6
 
 ### Fixes

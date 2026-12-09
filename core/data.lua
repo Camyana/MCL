@@ -791,7 +791,7 @@ MCLcore.mountList[14] = {
 		},
 		TimeWalking = {
 			name = "Timewalking",
-			mounts = {129923, 129922, 87775, 167894, 167895, 133543, 188674, 187595, 231374, 224398, 224399, 234730, 232624, 205208, 234721, 234716, 234740, 238739, 245694, 245695, 257513, 257514, 257516, 257511, 258515, 259463, 258884, 192778, 210140, 182083, 258488, 287513},
+			mounts = {129923, 129922, 87775, 167894, 167895, 133543, 188674, 187595, 231374, 224398, 224399, 234730, 232624, 205208, 234721, 234716, 234740, 238739, 245694, 245695, 257513, 257514, 257516, 257511, 258515, 259463, 258884, 192778, 210140, 287513},
 			mountID = {}
 		},
 		WinterVeil = {
@@ -2600,8 +2600,6 @@ MCLcore.mountNotes = {
 	[223284] = "Purchased from Nib in Quillgrave for 3,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
 	[275255] = "Purchased from Nib in Quillgrave for 4,000 Bound Silver, Talebound's warband-wide currency. Also sold through the Talebound store in the game menu. Added in Patch 12.1.7.",
 	[287513] = "Reward from the achievement \"Master of the Turbulent Timeways VI.\" Gain Mastery of Timeways in any 4 weeks of Turbulent Timeways VI, which runs from December 1, 2026 to January 26, 2027.",
-	[182083] = "Sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking.",
-	[258488] = "Sold by Collector Ta'steld in Oribos for 5,000 Timewarped Badges during Shadowlands Timewalking.",
 	["m1046"] = "Paladin only. Automatically learned by Dark Iron Dwarf Paladins. Alliance.",
 	["m1047"] = "Paladin only. Automatically learned by Dwarf Paladins. Alliance.",
 	["m1445"] = "You must solo the entire dungeon Plaguefall on Heroic or Mythic difficulty. {{m:1536,22.2,41.4}}\nAfter defeating the last boss, backtrack to the Domina Venomblade boss arena.\nThe Slime Serpent appears in the pool on the side.",

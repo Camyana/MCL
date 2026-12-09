@@ -305,7 +305,6 @@ MCL_GUIDE_CURRENCY_DATA = {
     [327408] = { { type = "item", id = 103533, amount = 1 } },
     [332256] = { { type = "gold", id = 0, amount = 300000000 } }, -- Duskflutter Ardenmoth
     [332464] = { { type = "currency", id = 1813, amount = 3000 } }, -- Armored Plaguerot Tauralus
-    [332482] = { { type = "currency", id = 1166, amount = 5000 } }, -- Bonecleaver's Skullboar
     [332484] = { { type = "gold", id = 0, amount = 300000000 } }, -- Lurid Bloodtusk
     [341639] = { { type = "gold", id = 0, amount = 300000000 } }, -- Court Sinrunner
     [342334] = { { type = "gold", id = 0, amount = 300000000 } }, -- Gilded Prowler
@@ -478,7 +477,6 @@ MCL_GUIDE_CURRENCY_DATA = {
     [1261579] = { { type = "currency", id = 3316, amount = 6000 } }, -- Ravenous Shredclaw
     [1261584] = { { type = "currency", id = 3316, amount = 6000 } }, -- Prowling Shredclaw
     [1261585] = { { type = "currency", id = 3316, amount = 6000 } }, -- Frenzied Shredclaw
-    [1263369] = { { type = "currency", id = 1166, amount = 5000 } }, -- Skypaw Glimmerfur
     [1263387] = { { type = "currency", id = 1166, amount = 5000 } }, -- Crimson Lupine
     [1264621] = { { type = "gold", id = 0, amount = 40000000 } }, -- Brawlin' Bruno
     [1264643] = { { type = "gold", id = 0, amount = 100000000 } }, -- Ballistic Bronco

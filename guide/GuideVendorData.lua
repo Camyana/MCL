@@ -394,7 +394,6 @@ MCL_GUIDE_VENDOR_DATA = {
     [1352] = { { npc = "Deathguard Netharian", zone = "Orgrimmar", m = 85, x = 41.8, y = 73 } },
     [1361] = { { npc = "Aithlyn", zone = "Ardenweald", m = 1565, x = 48.4, y = 50.4 } },  -- Duskflutter Ardenmoth
     [1369] = { { npc = "Su Zettai", zone = "Maldraxxus", m = 1741 } },  -- Armored Plaguerot Tauralus
-    [1374] = { { npc = "Collector Ta'Steld", zone = "Oribos", m = 1670, x = 55.2, y = 63.4 } },  -- Bonecleaver's Skullboar
     [1375] = { { npc = "Nalcorn Talsen", zone = "Maldraxxus", m = 1536, x = 50.6, y = 53.4 } },  -- Lurid Bloodtusk
     [1420] = { { npc = "Spindlenose", zone = "Ardenweald", m = 1565, x = 59.4, y = 52.8 } },  -- Umbral Scythehorn
     [1421] = { { npc = "Mistress Mihaela", zone = "Revendreth", m = 1525, x = 61.4, y = 63.8 } },  -- Court Sinrunner
@@ -544,7 +543,6 @@ MCL_GUIDE_VENDOR_DATA = {
     [2789] = { { npc = "Void Researcher Anomander", zone = "Voidstorm", m = 2664, x = 47.1, y = 66.2 } },  -- Ravenous Shredclaw
     [2791] = { { npc = "Thraxadar", zone = "Masters' Perch", m = 2444, x = 39.3, y = 81.1 } },  -- Prowling Shredclaw
     [2792] = { { npc = "Thraxadar", zone = "Masters' Perch", m = 2444, x = 39.3, y = 81.1 } },  -- Frenzied Shredclaw
-    [2803] = { { npc = "Collector Ta'steld", zone = "Oribos", m = 1670, x = 55.2, y = 63.4 } },  -- Skypaw Glimmerfur
     [2804] = { { npc = "Collector Ta'steld", zone = "Oribos", m = 1670, x = 55.2, y = 63.4 } },  -- Crimson Lupine
     [2807] = {  -- Brawlin' Bruno (Brawler's Guild rank 6)
         { npc = "Quackenbush", zone = "Bizmo's Brawlpub", m = 500, x = 27, y = 25 },
